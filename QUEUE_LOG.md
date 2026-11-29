@@ -1,6 +1,6 @@
 # Instagram Reels queue log
 
-**Queue next (new listings, Nov 29):** Realtor_Closing_Gift_Explore.mp4, Family_Medical_Keeper_Explore.mp4, Family_Emergency_Keeper_Explore.mp4. Babysitter_Info_Sheet_Explore.mp4, Pet_Vaccine_Record_Explore.mp4, Emergency_Kit_Checklist_Explore.mp4, Family_Emergency_Plan_Explore.mp4. Captions are in CAPTIONS.md. Space them out (not back to back).
+**Queue next (new listings, Nov 29):** Realtor_Closing_Gift_Explore.mp4, Family_Medical_Keeper_Explore.mp4, Family_Emergency_Keeper_Explore.mp4, Babysitter_Info_Sheet_Explore.mp4, Pet_Vaccine_Record_Explore.mp4, Emergency_Kit_Checklist_Explore.mp4, Family_Emergency_Plan_Explore.mp4. Captions are in CAPTIONS.md. Space them out (not back to back).
 
 Videos in `reels/` and when they were queued in Buffer (channel: willowandtally, Instagram).
 
