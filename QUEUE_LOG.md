@@ -1,6 +1,6 @@
 # Instagram Reels queue log
 
-**Queue next (new listings, Nov 29):** Realtor_Closing_Gift_Explore.mp4, Pet_Care_Keeper_Explore.mp4, Family_Medical_Keeper_Explore.mp4, Family_Emergency_Keeper_Explore.mp4. Captions are in CAPTIONS.md. Space them out (not back to back).
+**Queue next (new listings, Nov 29):** Realtor_Closing_Gift_Explore.mp4, Family_Medical_Keeper_Explore.mp4, Family_Emergency_Keeper_Explore.mp4. Captions are in CAPTIONS.md. Space them out (not back to back).
 
 Videos in `reels/` and when they were queued in Buffer (channel: willowandtally, Instagram).
 
@@ -21,3 +21,4 @@ Not yet queued: Pet_Care_Keeper, Family_Medical_Keeper, Family_Emergency_Keeper,
 | Realtor_Gift_Type_Once_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted, then deleted from Instagram) |
 | Realtor_Gift_Type_Once_v2_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted, then deleted from Instagram) |
 | Realtor_Gift_Type_Once_v3_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted, with music; live) |
+| Pet_Care_Keeper_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted right away, with music) |
