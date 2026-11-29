@@ -1,5 +1,7 @@
 # Instagram Reels queue log
 
+**Queue next (new listings, Nov 29):** Pet_Care_Keeper_Explore.mp4, Family_Medical_Keeper_Explore.mp4, Family_Emergency_Keeper_Explore.mp4. Captions are in CAPTIONS.md. Space them out (not back to back).
+
 Videos in `reels/` and when they were queued in Buffer (channel: willowandtally, Instagram).
 
 | Video | Queued on | Posts on |
@@ -15,4 +17,4 @@ Videos in `reels/` and when they were queued in Buffer (channel: willowandtally,
 | Renovation_Keeper_Explore.mp4 | 2026-11-29 | 2026-12-10 |
 | Home_Buyer_Keeper_Explore.mp4 | 2026-11-29 | 2026-12-11 |
 
-Not yet queued: Moving_Keeper, Estate_Keeper, Legacy_and_Estate_Bundle, Executor_Checklist, Home_Buying_Checklist, Home_Maintenance_Checklist.
+Not yet queued: Pet_Care_Keeper, Family_Medical_Keeper, Family_Emergency_Keeper, Moving_Keeper, Estate_Keeper, Legacy_and_Estate_Bundle, Executor_Checklist, Home_Buying_Checklist, Home_Maintenance_Checklist.
