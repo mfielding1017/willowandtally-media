@@ -29,7 +29,7 @@ Instant download on Etsy. Link in bio.
 
 #emergencypreparedness #familysafety #emergencykit #homeorganization #beprepared
 
-## Realtor_Gift_Type_Once_Explore.mp4
+## Realtor_Gift_Type_Once_v2_Explore.mp4 (same caption for the original file)
 Realtors: type your name once, and it's on every page. 🏡
 
 The Realtor Closing Gift is the Home Keeper home maintenance system, personalized with your name, brokerage, and phone on the cover, a welcome letter, a Your Agent page, and the footer of all 31 pages. Give it to every client, in about 5 minutes per closing.
