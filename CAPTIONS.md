@@ -46,3 +46,48 @@ Most closing gifts get used once. This one keeps their new home's maintenance, w
 Instant download on Etsy. Link in bio.
 
 #realtor #closinggift #realestatemarketing #newhomeowner #realtorsofinstagram
+
+## Medication_Log_Explore.mp4
+Every medicine, every dose, every refill. 💊
+
+A fillable medication list, a daily dose checklist, and a refill tracker that shows when each one runs out. For your own meds, a child's, or an aging parent's.
+
+Instant download on Etsy. Link in bio.
+
+#medicationlog #caregiver #agingparents #medicaltracker #momlife
+
+## Pet_Vaccine_Record_Explore.mp4
+Does your pet sitter know everything they need to? 🐶
+
+A pet profile, vaccine record, and preventive log, plus sitter instructions with the vet and pet poison control numbers. Fill it in on screen or print it.
+
+Instant download on Etsy. Link in bio.
+
+#petsitter #dogmom #catmom #newpuppy #petcare
+
+## Emergency_Kit_Checklist_Explore.mp4
+Build your emergency kit before you need it. 🔦
+
+A home supply kit checklist, a go-bag list for each person, car and work kits, and a log to keep stored water and food fresh.
+
+Instant download on Etsy. Link in bio.
+
+#emergencykit #gobag #emergencypreparedness #hurricaneprep #familysafety
+
+## Family_Emergency_Plan_Explore.mp4
+Where would your family meet if something happened? 🏠
+
+A one-page family emergency plan for the fridge, a home escape map, utility shutoffs, and wallet cards for everyone. The plan every family means to make.
+
+Instant download on Etsy. Link in bio.
+
+#familyemergencyplan #firesafety #preparedness #familysafety #momhacks
+
+## Babysitter_Info_Sheet_Explore.mp4
+Date night? Leave your sitter everything they need. 🌙
+
+Contacts, each child's allergies and bedtime routine, tonight's schedule, and a page for the sitter's notes. Fill it in once and leave it on the counter.
+
+Instant download on Etsy. Link in bio.
+
+#babysitter #datenight #momhacks #parentinghacks #nanny
