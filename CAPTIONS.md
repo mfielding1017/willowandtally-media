@@ -28,3 +28,21 @@ The Family Emergency Keeper works out how much water and food your family needs,
 Instant download on Etsy. Link in bio.
 
 #emergencypreparedness #familysafety #emergencykit #homeorganization #beprepared
+
+## Realtor_Gift_Type_Once_Explore.mp4
+Realtors: type your name once, and it's on every page. 🏡
+
+The Realtor Closing Gift is the Home Keeper home maintenance system, personalized with your name, brokerage, and phone on the cover, a welcome letter, a Your Agent page, and the footer of all 31 pages. Give it to every client, in about 5 minutes per closing.
+
+Instant download on Etsy. Link in bio.
+
+#realtorlife #closinggift #realestateagent #realtorgift #clientappreciation
+
+## Realtor_Closing_Gift_Explore.mp4
+A closing gift your clients will use for years. 🔑
+
+Most closing gifts get used once. This one keeps their new home's maintenance, warranties, and records in one place, and every page reminds them who their agent is. One purchase covers all your clients.
+
+Instant download on Etsy. Link in bio.
+
+#realtor #closinggift #realestatemarketing #newhomeowner #realtorsofinstagram
