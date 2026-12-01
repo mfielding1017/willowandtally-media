@@ -23,3 +23,5 @@ Not yet queued: Pet_Care_Keeper, Family_Medical_Keeper, Family_Emergency_Keeper,
 | Realtor_Gift_Type_Once_v3_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted, with music; live) |
 | Pet_Care_Keeper_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted right away, with music) |
 | Medication_Log_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted right away, with music) |
+
+- 2026-12-01: Home_Budget_Keeper_Explore.mp4 posted to Instagram (shareNow). 4 budget pins scheduled on Pinterest (board: Budget & Money Organization) Dec 1 9 PM, Dec 2-4 12:30 PM.
