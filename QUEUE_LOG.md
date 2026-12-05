@@ -25,3 +25,4 @@ Not yet queued: Pet_Care_Keeper, Family_Medical_Keeper, Family_Emergency_Keeper,
 | Medication_Log_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted right away, with music) |
 
 - 2026-12-01: Home_Budget_Keeper_Explore.mp4 posted to Instagram (shareNow). 4 budget pins scheduled on Pinterest (board: Budget & Money Organization) Dec 1 9 PM, Dec 2-4 12:30 PM.
+- 2026-12-05: 28 Pinterest pins from pins_week2/ scheduled with Pinterest's own scheduler, 4 a day (8 AM, 12 PM, 5 PM, 9 PM), Dec 6 to Dec 12, 5 PM. Pins 1-3 went out without the AI-modified label; the rest are AI-modified with Show similar products off. New boards: Small Business Templates, Landlord & Rental Property.
