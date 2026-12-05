@@ -1,0 +1,107 @@
+/**
+ * Contractor Job Kit - "Save as PDF" menu for Google Sheets
+ *
+ * Adds a "Save as PDF" menu. Each item saves one form (Estimate, Change Order,
+ * Invoice or Receipt) as a one-page PDF in a Google Drive folder called
+ * "Contractor Kit PDFs", named after the job, for example
+ * "Invoice INV-1042 - Jordan Ellis.pdf".
+ */
+
+var FORMS = {
+  'Estimate':     { range: 'A1:G53', nameCell: 'I2' },
+  'Change Order': { range: 'A1:G34', nameCell: 'I2' },
+  'Invoice':      { range: 'A1:G68', nameCell: 'I2' },
+  'Receipt':      { range: 'A1:D25', nameCell: 'I9' }
+};
+var FOLDER_NAME = 'Contractor Kit PDFs';
+
+function onOpen() {
+  SpreadsheetApp.getUi()
+    .createMenu('Save as PDF')
+    .addItem('Save Estimate as PDF', 'saveEstimatePdf')
+    .addItem('Save Change Order as PDF', 'saveChangeOrderPdf')
+    .addItem('Save Invoice as PDF', 'saveInvoicePdf')
+    .addItem('Save Receipt as PDF', 'saveReceiptPdf')
+    .addSeparator()
+    .addItem('Save the form I\'m looking at', 'saveCurrentPdf')
+    .addToUi();
+}
+
+function saveEstimatePdf()    { savePdf_('Estimate'); }
+function saveChangeOrderPdf() { savePdf_('Change Order'); }
+function saveInvoicePdf()     { savePdf_('Invoice'); }
+function saveReceiptPdf()     { savePdf_('Receipt'); }
+
+function saveCurrentPdf() {
+  var name = SpreadsheetApp.getActiveSheet().getName();
+  if (!FORMS[name]) {
+    SpreadsheetApp.getUi().alert('Open the Estimate, Change Order, Invoice or Receipt tab first.');
+    return;
+  }
+  savePdf_(name);
+}
+
+function savePdf_(sheetName) {
+  var ui = SpreadsheetApp.getUi();
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheet = ss.getSheetByName(sheetName);
+  if (!sheet) {
+    ui.alert('Could not find a tab named "' + sheetName + '". Was it renamed?');
+    return;
+  }
+  SpreadsheetApp.flush();
+
+  var form = FORMS[sheetName];
+  var fileName = String(sheet.getRange(form.nameCell).getDisplayValue() || sheetName)
+    .replace(/[\\\/:*?"<>|]/g, '-')
+    .trim();
+
+  var params = {
+    format: 'pdf',
+    gid: sheet.getSheetId(),
+    range: form.range,
+    size: 'letter',
+    portrait: 'true',
+    fitw: 'true',
+    gridlines: 'false',
+    printtitle: 'false',
+    sheetnames: 'false',
+    pagenum: 'UNDEFINED',
+    fzr: 'false',
+    horizontal_alignment: 'CENTER',
+    top_margin: '0.5',
+    bottom_margin: '0.5',
+    left_margin: '0.5',
+    right_margin: '0.5'
+  };
+  var query = Object.keys(params).map(function (k) {
+    return k + '=' + encodeURIComponent(params[k]);
+  }).join('&');
+  var url = 'https://docs.google.com/spreadsheets/d/' + ss.getId() + '/export?' + query;
+
+  var response = UrlFetchApp.fetch(url, {
+    headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() },
+    muteHttpExceptions: true
+  });
+  if (response.getResponseCode() !== 200) {
+    ui.alert('Google could not create the PDF right now (code ' + response.getResponseCode() + '). Try again in a minute.');
+    return;
+  }
+
+  var file = getFolder_().createFile(response.getBlob().setName(fileName + '.pdf'));
+  var html = HtmlService.createHtmlOutput(
+    '<div style="font-family:Arial;font-size:14px;line-height:1.5">' +
+    'Saved <b>' + escapeHtml_(file.getName()) + '</b> to your Google Drive folder "' + FOLDER_NAME + '".' +
+    '<p><a href="' + file.getUrl() + '" target="_blank">Open the PDF</a></p></div>'
+  ).setWidth(420).setHeight(150);
+  ui.showModalDialog(html, 'PDF saved');
+}
+
+function getFolder_() {
+  var folders = DriveApp.getFoldersByName(FOLDER_NAME);
+  return folders.hasNext() ? folders.next() : DriveApp.createFolder(FOLDER_NAME);
+}
+
+function escapeHtml_(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
