@@ -1,6 +1,6 @@
 # Instagram Reels queue log
 
-**Queue next (new listings, Nov 29):** Realtor_Closing_Gift_Explore.mp4, Family_Medical_Keeper_Explore.mp4, Family_Emergency_Keeper_Explore.mp4, Babysitter_Info_Sheet_Explore.mp4, Pet_Vaccine_Record_Explore.mp4, Emergency_Kit_Checklist_Explore.mp4, Family_Emergency_Plan_Explore.mp4. Captions are in CAPTIONS.md. Space them out (not back to back).
+**Queue next (new listings, Nov 29):** Family_Emergency_Plan_Explore.mp4. Captions are in CAPTIONS.md. Space them out (not back to back).
 
 Videos in `reels/` and when they were queued in Buffer (channel: willowandtally, Instagram).
 
@@ -16,8 +16,14 @@ Videos in `reels/` and when they were queued in Buffer (channel: willowandtally,
 | New_Homeowner_Bundle_Explore.mp4 | 2026-11-29 | 2026-12-09 |
 | Renovation_Keeper_Explore.mp4 | 2026-11-29 | 2026-12-10 |
 | Home_Buyer_Keeper_Explore.mp4 | 2026-11-29 | 2026-12-11 |
+| Realtor_Closing_Gift_Explore.mp4 | 2026-12-06 | 2026-12-07 8:41 PM ET |
+| Family_Medical_Keeper_Explore.mp4 | 2026-12-06 | 2026-12-08 7:33 PM ET |
+| Family_Emergency_Keeper_Explore.mp4 | 2026-12-06 | 2026-12-09 6:45 PM ET |
+| Babysitter_Info_Sheet_Explore.mp4 | 2026-12-06 | 2026-12-10 10:00 AM ET |
+| Pet_Vaccine_Record_Explore.mp4 | 2026-12-06 | 2026-12-11 7:17 AM ET |
+| Emergency_Kit_Checklist_Explore.mp4 | 2026-12-06 | 2026-12-14 8:41 PM ET |
 
-Not yet queued: Pet_Care_Keeper, Family_Medical_Keeper, Family_Emergency_Keeper, Moving_Keeper, Estate_Keeper, Legacy_and_Estate_Bundle, Executor_Checklist, Home_Buying_Checklist, Home_Maintenance_Checklist.
+Not yet queued: Family_Emergency_Plan, Moving_Keeper, Estate_Keeper, Legacy_and_Estate_Bundle, Executor_Checklist, Home_Buying_Checklist, Home_Maintenance_Checklist.
 | Realtor_Gift_Type_Once_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted, then deleted from Instagram) |
 | Realtor_Gift_Type_Once_v2_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted, then deleted from Instagram) |
 | Realtor_Gift_Type_Once_v3_Explore.mp4 | 2026-11-29 | 2026-11-29 (posted, with music; live) |
